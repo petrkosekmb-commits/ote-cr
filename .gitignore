@@ -7,3 +7,10 @@ node_modules/
 *.p12
 *.pem
 *.key
+
+*.csv
+*.xlsx
+*.tsv
+*.har
+*.p7b
+config.local.*
